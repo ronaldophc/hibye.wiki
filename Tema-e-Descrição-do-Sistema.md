@@ -1,11 +1,9 @@
 # Sistema de Controle de Ponto Online
 
-## Tema do Sistema
+## Sobre
 
-### Problema
 Com o aumento das empresas adotando modelos de trabalho **home office** e **híbrido**, surgiu a necessidade de um controle eficaz de ponto para funcionários que trabalham remotamente. Para atender a essa demanda, desenvolveremos um sistema web de fácil acesso que permite ao funcionário registrar seu ponto de maneira simples.
 
-### Justificativa
 Nosso sistema visa solucionar a demanda de controle de ponto remoto para empresas que já utilizavam sistemas presenciais e também para aquelas que estão adotando o modelo de trabalho híbrido. A relevância do tema é evidente dado o contexto atual de transformação do trabalho, trazendo impacto positivo tanto para empresas quanto para seus colaboradores.
 
 ---
