@@ -44,11 +44,11 @@ As seguintes tecnologias serão utilizadas no desenvolvimento do sistema:
 - **HTML**
 - **CSS**
 - **JavaScript**
-- **PHP**.
-- **Tailwind CSS**.
-- **MySQL**.
-- **Docker**.
-- **IMask**: Biblioteca JavaScript utilizada para formatação de campos de input.
+- **PHP**
+- **Tailwind CSS**
+- **MySQL**
+- **Docker**
+- **IMask**: Biblioteca JavaScript utilizada para formatação de campos de input
   - [IMask](https://imask.js.org/)
-- **IziToast**: Biblioteca de notificações estilizadas para melhorar a experiência do usuário.
+- **IziToast**: Biblioteca de notificações estilizadas para melhorar a experiência do usuário
   - [IziToast](https://marcelodolza.github.io/iziToast/)
