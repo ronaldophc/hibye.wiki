@@ -5,5 +5,13 @@ Com várias empresas adotando modelos de trabalho **home office**, surgiu a nece
 Nosso sistema visa atender às novas demandas desse modelo de trabalho, tanto para empresas que já utilizavam sistemas presenciais quanto para novas empresas, com um sistema web simples que permite o gerenciamento da jornada de trabalho totalmente online.
 
 ---
+## Conteúdo
 
 1. [Tema e Descrição do Sistema](https://github.com/ronaldophc/hibye/wiki/Tema-e-Descri%C3%A7%C3%A3o-do-Sistema)
+
+---
+
+## Colaboradores
+
+- [João Victor Santos Bacelar](https://github.com/bacelarjv)
+- [Ronaldo P H Campos](https://github.com/ronaldophc)
