@@ -1,5 +1,7 @@
 # HiBye - Sistema de Controle de Ponto Online
 
+Vídeo apresentação: https://youtu.be/hu5CTPBbvmU
+
 ## Sobre
 
 Com várias empresas adotando modelos de trabalho **home office**, surge a necessidade de adaptar o sistema de ponto para esta modalidade.<br>
