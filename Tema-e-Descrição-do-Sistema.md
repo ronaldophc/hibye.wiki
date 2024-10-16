@@ -16,8 +16,6 @@ O sistema de controle de ponto online permite que funcionários registrem seus h
 - **Relatórios de Ponto e Banco de Horas**: Geração de relatórios para os funcionários e RH.
 - **Controle de Acessos e Permissões**: Administração em níveis: Dono, gerente, RH, Chefe de setor.
 
-Essas funcionalidades ajudam a resolver o problema de controle de ponto remoto, substituindo processos manuais e garantindo maior eficiência e precisão.
-
 ---
 
 ## Impacto Esperado
