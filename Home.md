@@ -1,8 +1,8 @@
 # Seja bem-vindo à wiki do HiBye!
 
- Com várias empresas adotando modelos de trabalho **home office**, surgiu a necessidade de um controle eficaz do ponto dos funcionários remotamente. 
+Com várias empresas adotando modelos de trabalho **home office**, surgiu a necessidade de um controle eficaz do ponto dos funcionários remotamente. 
 <br>
- Nosso sistema visa atender às novas demandas desse modelo de trabalho, tanto para empresas que já utilizavam sistemas presenciais quanto para novas empresas, com um sistema web simples que permite o gerenciamento da jornada de trabalho totalmente online.
+Nosso sistema visa atender às novas demandas desse modelo de trabalho, tanto para empresas que já utilizavam sistemas presenciais quanto para novas empresas, com um sistema web simples que permite o gerenciamento da jornada de trabalho totalmente online.
 
 ---
 
