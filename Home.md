@@ -13,5 +13,5 @@ Nosso sistema visa atender às novas demandas desse modelo de trabalho, tanto pa
 
 ## Colaboradores
 
-- ![Github Joao]((https://github.com/bacelarjv.png)) [João Victor Santos Bacelar](https://github.com/bacelarjv)
-- ![Github Ronaldo]((https://avatars.githubusercontent.com/u/129230604?v=4)) [Ronaldo P H Campos](https://github.com/ronaldophc)
+- <img src="https://github.com/bacelarjv.png" width="50" height="50"> [João Victor Santos Bacelar](https://github.com/bacelarjv)
+- <img src="https://github.com/ronaldophc.png" width="50" height="50"> [Ronaldo P H Campos](https://github.com/ronaldophc)
