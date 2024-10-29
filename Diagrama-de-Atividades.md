@@ -5,11 +5,15 @@ Video apresentação: https://www.youtube.com/watch?v=rpMMzAAzxjI
 ## Diagrama - Cadastro de funcionário
 
 Contas de funcionários poderão ser criados apenas por contas administradoras(Gerente, RH, CEO, Chefe de setor...).
-Para iniciar o cadastro o administrador deve estar autenticado, ao entrar na página de cadastro de um novo funcionário deverá ser preenchido algumas informações como CPF, nome completo, carga de trabalho semanal, senha, etc...
+Para iniciar o cadastro o administrador deve estar autenticado, ao entrar na página de cadastro de um novo funcionário deverá ser preenchido algumas informações como CPF, nome completo, carga de trabalho semanal, senha, etc... <br>
+![diagrama funcionario](https://github.com/user-attachments/assets/45cc28a0-8180-44b8-b121-b1a05a469fda)
+
 
 ## Diagrama - Registro de ponto
 
-Para o funcionário registrar seu horário será rápido, ao entrar no sistema e entrar com sua conta, irá aparecer em sua tela o horário do servidor e um botão para registrar seu ponto, ao clicar irá armazenar no banco de dados o horário atual.
+Para o funcionário registrar seu horário será rápido, ao entrar no sistema e entrar com sua conta, irá aparecer em sua tela o horário do servidor e um botão para registrar seu ponto, ao clicar irá armazenar no banco de dados o horário atual.<br>
+![registro de ponto](https://github.com/user-attachments/assets/1fd30d10-7600-4420-8c39-ebf6f20d7d5a)
+
 
 ## Diagrama - Cartão ponto do funcionário(Relatório)
 
