@@ -8,6 +8,7 @@ Nosso sistema visa atender às novas demandas desse modelo de trabalho, tanto pa
 ## Conteúdo
 
 1. [Tema e Descrição do Sistema](https://github.com/ronaldophc/hibye/wiki/Tema-e-Descri%C3%A7%C3%A3o-do-Sistema)
+2. [Diagrama de atividades](https://github.com/ronaldophc/hibye/wiki/Diagrama-de-Atividades)
 
 ---
 
