@@ -10,7 +10,7 @@ Nosso sistema visa atender às novas demandas desse modelo de trabalho, tanto pa
 1. [Tema e Descrição do Sistema](https://github.com/ronaldophc/hibye/wiki/Tema-e-Descri%C3%A7%C3%A3o-do-Sistema)
 2. [Diagrama de atividades](https://github.com/ronaldophc/hibye/wiki/Diagrama-de-Atividades)
 3. [Modelagem do Banco de Dados](https://github.com/ronaldophc/hibye/wiki/Modelagem-do-Banco-de-Dados)
-4. [Área administrativa e área do usuário](https://github.com/ronaldophc/hibye/wiki/Autentica%C3%A7%C3%A3o-de-usu%C3%A1rios)
+4. [Área administrativa e área do usuário](https://github.com/ronaldophc/hibye/wiki/%C3%81rea-administrativa-e-%C3%A1rea-do-usu%C3%A1rio)
 ---
 
 ## Colaboradores
