@@ -11,6 +11,7 @@ Nosso sistema visa atender às novas demandas desse modelo de trabalho, tanto pa
 2. [Diagrama de atividades](https://github.com/ronaldophc/hibye/wiki/Diagrama-de-Atividades)
 3. [Modelagem do Banco de Dados](https://github.com/ronaldophc/hibye/wiki/Modelagem-do-Banco-de-Dados)
 4. [Área administrativa e área do usuário](https://github.com/ronaldophc/hibye/wiki/%C3%81rea-administrativa-e-%C3%A1rea-do-usu%C3%A1rio)
+5. [CRUD](https://github.com/ronaldophc/hibye/wiki/CRUD)
 ---
 
 ## Colaboradores
